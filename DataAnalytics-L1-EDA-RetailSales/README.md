@@ -61,7 +61,7 @@ Dataset Source: [Kaggle – Retail Sales Dataset](https://www.kaggle.com/dataset
 - `retail_sales_dataset.csv` – Dataset
 
 👩‍💻 Author
-Nishika
+Vishav
 
 Oasis Infobyte Internship – Data Analytics  
 Level 1 – Task 1: Exploratory Data Analysis (EDA)
